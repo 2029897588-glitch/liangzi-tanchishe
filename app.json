@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "LiangziSnake",
+    "name": "良子贪吃蛇",
     "slug": "LiangziSnake",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -24,7 +24,13 @@
       "predictiveBackGestureEnabled": false
     },
     "web": {
-      "favicon": "./assets/favicon.png"
+      "favicon": "./assets/favicon.png",
+      "name": "良子大作战",
+      "shortName": "良子大作战",
+      "themeColor": "#1A1A24",
+      "backgroundColor": "#1A1A24",
+      "display": "standalone",
+      "orientation": "portrait"
     }
   }
 }
